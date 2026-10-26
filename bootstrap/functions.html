@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Odd or Even</h1>
+    <p id="a"></p>
+    <script>
+    function rim(n) {
+        if (n % 2 === 0){
+            return `${n} is an even number`
+        } else{
+            return `${n} is an odd number`
+        }
+    }
+
+    let a = rim(9);
+    document.getElementById("a").innerHTML = a;
+    </script>
+</body>
+</html>
