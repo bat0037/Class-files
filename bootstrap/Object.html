@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="name"></p>
+    <p id="age"></p>
+    <p id="grade"></p>
+    <p id="class"></p>
+    <p id="Geology"></p>
+    <script>
+        const user = {
+            name: "chanukya",
+            age: 13,
+            school:{
+            grade: 8,
+            class: "8G",
+            grades:{
+                Math: "A+",
+                English: "F-",
+                Science:{
+                    Bioligy: "A+",
+                    Geology: "A+",
+                }
+            }
+            }
+        };
+
+        document.getElementById("name").innerHTML = user.name;
+        document.getElementById("age").innerHTML = user.age;
+        document.getElementById("grade").innerHTML = user.school.grade;
+        document.getElementById("class").innerHTML = user.school.class;
+        document.getElementById("class").innerHTML = user.school.grades.Science.Bioligy;
+    </script>
+</body>
+</html>
