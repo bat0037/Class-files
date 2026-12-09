@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <h2>Guess the Number (1-10)</h2>
+
+    <input type="number" id="guess">
+    <Button onclick="checkGuess()">Check</Button>
+
+    <p id="result"></p>
+
+    <script>
+        let secret = Math.floor(Math.random() * 10) + 1;
+
+        function checkGuess() {
+            let guess = Number(document.getElementById("guess").value);
+
+            if (guess === secret) {
+                document.getElementById("result").innerHTML = "Correct!";
+            } else {
+                document.getElementById("result").innerHTML = "Try Again!";
+            }
+        }
+    </script>
+</body>
+</html>
